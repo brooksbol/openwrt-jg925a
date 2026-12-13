@@ -1,0 +1,32 @@
+{
+  "model": "hpe_1920-24g-poe-180w",
+  "channel_ids_one_based": true,
+  "physical_port_by_channel": {
+    "1": 8,
+    "2": 7,
+    "3": 6,
+    "4": 5,
+    "5": 4,
+    "6": 3,
+    "7": 2,
+    "8": 1,
+    "9": 16,
+    "10": 15,
+    "11": 14,
+    "12": 13,
+    "13": 12,
+    "14": 11,
+    "15": 10,
+    "16": 9,
+    "17": 24,
+    "18": 23,
+    "19": 22,
+    "20": 21,
+    "21": 20,
+    "22": 19,
+    "23": 18,
+    "24": 17
+  },
+  "change": "labels only; retain IDs, enable/mode/priority and180W budget",
+  "evidence": "original support bank-of-eight precedent plus current two powered ports; not independent testing of all24outputs"
+}

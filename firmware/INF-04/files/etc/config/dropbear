@@ -1,0 +1,8 @@
+# Provision over serial before enabling network administration.
+config dropbear 'main'
+ option enable '0'
+ option PasswordAuth 'off'
+ option RootPasswordAuth 'off'
+ option LocalPortForward 'off'
+ option RemotePortForward 'off'
+ option Interface 'lan'

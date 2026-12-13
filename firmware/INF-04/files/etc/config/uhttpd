@@ -1,0 +1,2 @@
+# No server instances in the generic staging image.
+# The protected deployment payload supplies the management-only HTTPS instance.

@@ -1,0 +1,56 @@
+{
+  "openwrt_version": "25.12.6",
+  "profile": "hpe_1920-24g-poe-180w",
+  "target": "realtek/rtl838x",
+  "core_commit": "981c978eff636fc7d81f0ed17b00e2a6317c949a",
+  "package_feed_commit": "093d551675b1119a06ef224d419905e8d6b2af1a",
+  "luci_feed_commit": "75a306df84a020c57a631ef5b4c02ace56d93387",
+  "ubuntu_base": "ubuntu@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391",
+  "linux_build_platform": "linux/amd64",
+  "files": [
+    {
+      "name": "kernel-debug.tar.zst",
+      "sha256": "f240de05e00f22442e8fc6b4cb6c29289dbcef696e7bb6ba00b39d13f1fe6901",
+      "bytes": 63393134,
+      "url": "https://downloads.openwrt.org/releases/25.12.6/targets/realtek/rtl838x/kernel-debug.tar.zst",
+      "matches_signed_release_checksum_list": true
+    },
+    {
+      "name": "openwrt-imagebuilder-25.12.6-realtek-rtl838x.Linux-x86_64.tar.zst",
+      "sha256": "a277f0872f24ae60cab619ab8c9ae220d3ae5763dd00f8e18ec00968f3faeb27",
+      "bytes": 53651924,
+      "url": "https://downloads.openwrt.org/releases/25.12.6/targets/realtek/rtl838x/openwrt-imagebuilder-25.12.6-realtek-rtl838x.Linux-x86_64.tar.zst",
+      "matches_signed_release_checksum_list": true
+    },
+    {
+      "name": "openwrt-toolchain-25.12.6-realtek-rtl838x_gcc-14.3.0_musl.Linux-x86_64.tar.zst",
+      "sha256": "841d7a6f7e398f738f86ea8ccc207a9d69e491ab6b0b1825bfc92f3e45919618",
+      "bytes": 47534101,
+      "url": "https://downloads.openwrt.org/releases/25.12.6/targets/realtek/rtl838x/openwrt-toolchain-25.12.6-realtek-rtl838x_gcc-14.3.0_musl.Linux-x86_64.tar.zst",
+      "matches_signed_release_checksum_list": true
+    }
+  ],
+  "trust_limit": "Release checksum signature verified in prior evidence; container base is pinned by registry content digest, not claimed vendor-signed firmware.",
+  "image_packaging_adjustment": {
+    "file": "target/linux/realtek/image/Makefile",
+    "original_sha256": "684cf79b52fc1e32e71fd334108c8996936ec8fe2f98db245b6be85e83a79a1d",
+    "adjusted_sha256": "76d2d456709cabb1f6cf1b0449474313928fe2c1ba3f786cc9a5078f43a61825",
+    "purpose": "Normalize 7z input mtime to SOURCE_DATE_EPOCH. Only image packaging metadata; no driver/kernel/daemon code change.",
+    "patch_sha256": "3548316311e24e0fc2a8d7d4b61c0defbf05fbe702e11bb376b0bf742023912c"
+  },
+  "reference_dtb": {
+    "sha256": "97ac981a3ca8f488829f3a3cf22e79183d3b95897f40945b2dd87245aa6b2e13",
+    "bytes": 14788,
+    "parent_official_initramfs_sha256": "f67fa4bbcaa8f0808f46d1b2a11833ce997a3e59278a686b9ebc9b59d5b12973",
+    "raw_kernel_offset": 17612192,
+    "purpose": "Exact verified stock JG925A DTB, reused as a hardware-profile content reference."
+  },
+  "vfs_reference_writer": {
+    "repository": "https://git.openwrt.org/project/firmware-utils.git",
+    "commit": "6a87eaf434cb89d4eba0b811a4b5d158fd9c519f",
+    "path": "src/mkh3cvfs.c",
+    "sha256": "c56658d532373cf5c7d6a073b65f2d0e207418a7c90b130d229662586dfd6c18",
+    "archive_mirror_sha256": "b40d6b02dc896359e413dd2ae9d0d616b5c1270dd1eb825b317d27fa531582e2",
+    "scope": "Provenance for the read-only exact-writer kernel-chain reader; not a general filesystem/recovery implementation."
+  }
+}

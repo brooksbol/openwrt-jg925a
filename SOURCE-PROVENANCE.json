@@ -1,0 +1,166 @@
+{
+  "source_revision": "72b2801b9e5d95718d1893848ccb9a21fadf0913",
+  "scope": "Fresh allowlisted source export; infrastructure history, validation archives, site configuration and credentials excluded",
+  "files": {
+    "firmware/INF-04/Dockerfile": {
+      "sha256": "6270223aef3e2af387ee784b65667c9d2764d7da33ea8f14dab59e3eb0aaa0a7",
+      "mode": "100644"
+    },
+    "firmware/INF-04/build.config": {
+      "sha256": "e19c7abac34cdd8bfdba4b2b774f2d471e436218f7731a00ae8439944e8fdf66",
+      "mode": "100644"
+    },
+    "firmware/INF-04/build.sh": {
+      "sha256": "762093507dcbca69331410a53a5eb410f860d2c7529efd8c5f013a8291c9d837",
+      "mode": "100755"
+    },
+    "firmware/INF-04/check-build-config.py": {
+      "sha256": "22224f5d8f73dfd87294afa0c2987c8b2cb0afedb891b9888c52add83f100a42",
+      "mode": "100644"
+    },
+    "firmware/INF-04/check-candidates.py": {
+      "sha256": "1b9af92de2048bfd33537d6efe35ed54bf6a1f87dd93b523a7c20eff41cb086d",
+      "mode": "100644"
+    },
+    "firmware/INF-04/check-deployment-semantics.py": {
+      "sha256": "8fc3a58fcf71fe3091c8eb2edc7904139a2a0d043673e3ac13922c486bd5d063",
+      "mode": "100644"
+    },
+    "firmware/INF-04/check-native-tools.py": {
+      "sha256": "9e5c831fc4dd42cafa10a486353c91036889ef584d514a2ced9a16ba96cc4f31",
+      "mode": "100644"
+    },
+    "firmware/INF-04/check-source.py": {
+      "sha256": "a5a994f1072288dab29c6099ef83b2873f9ee227eba5b1b648590a1fd5f56583",
+      "mode": "100644"
+    },
+    "firmware/INF-04/deployment-defaults.sh": {
+      "sha256": "3ad18a97c99fd2ebfac8127d5d35834ddd31c877cf58f8f92be81f06ff65aaae",
+      "mode": "100755"
+    },
+    "firmware/INF-04/enable-web-after-password.sh": {
+      "sha256": "82e5a1ca34a27d8e127cc6e09cdab70d16eab1cb0a72f3e57c98c6f5a43fbe32",
+      "mode": "100755"
+    },
+    "firmware/INF-04/export-recipe.py": {
+      "sha256": "923ae1e36aebc688fe6106fb3267c7ef84105b18b14878c6d072ca958a26a8a6",
+      "mode": "100644"
+    },
+    "firmware/INF-04/feeds.lock": {
+      "sha256": "c561ab0d0d7294dd484a3ca02d04ddac764c9afe375ef17be0eb9be89e8c4b5e",
+      "mode": "100644"
+    },
+    "firmware/INF-04/files/etc/config/dropbear": {
+      "sha256": "b33abdbda979fb8405f717c2362959f1b96d377209b9f156eeb2bd5dfa1810ef",
+      "mode": "100644"
+    },
+    "firmware/INF-04/files/etc/config/network": {
+      "sha256": "093b2dda8be14a924b1dbf3f6365059fada602cd867d03d8606d7547dc4c8022",
+      "mode": "100644"
+    },
+    "firmware/INF-04/files/etc/config/poe": {
+      "sha256": "a65f525bd177f7a45039b67bd98532d2b0bfad37cab35ce740de4ec5df18a11f",
+      "mode": "100644"
+    },
+    "firmware/INF-04/files/etc/config/uhttpd": {
+      "sha256": "a2dcc8791f86b0ec10501eca4c54d7706e793a77766229c6c923e0eb6baa6491",
+      "mode": "100644"
+    },
+    "firmware/INF-04/files/etc/inf04-profile": {
+      "sha256": "7c16e325ecca47ed4b323189bfc1eb9408ca6d706a7560e36da6778fd5f163ea",
+      "mode": "100644"
+    },
+    "firmware/INF-04/files/etc/sysctl.conf": {
+      "sha256": "e84fc072925bb858f90267f0e924ae939dcae515522e9b723d6a227c7dc838f8",
+      "mode": "100644"
+    },
+    "firmware/INF-04/files/etc/sysupgrade.conf": {
+      "sha256": "dd60c6eb5a179d2e7ba162f10afd2c734cc6d2034bdce760e802bd9e4001041d",
+      "mode": "100644"
+    },
+    "firmware/INF-04/files/etc/uci-defaults/99-inf04-staging": {
+      "sha256": "9c5a70b0724e0ce47a5392be5d4fc18fe481188c55ae25932dad37ac8d78c07a",
+      "mode": "100755"
+    },
+    "firmware/INF-04/input-lock.json": {
+      "sha256": "3f8662df287e3fc3b124a4353d925eab3d06c4ea7a16937279b7159f93fda727",
+      "mode": "100644"
+    },
+    "firmware/INF-04/inspect-images.py": {
+      "sha256": "69c5b966f084ec6bcfb92bce476b3232da9d659cea9af2104519a1092f001823",
+      "mode": "100644"
+    },
+    "firmware/INF-04/make-deployment-overlay.py": {
+      "sha256": "7524465bbf2fda4c887c6d04dddbc99899be55ff899013a5d32730c05b6d0523",
+      "mode": "100755"
+    },
+    "firmware/INF-04/poe-channel-map.json": {
+      "sha256": "a5e561499107d4b63c899e96565eba70fbbec01dc841a544d2bb543cac39c07c",
+      "mode": "100644"
+    },
+    "firmware/INF-04/post-install/fan-control.sh": {
+      "sha256": "6a74174bce9f26639381046483166c316082d75491546bcd61846ee77724c86f",
+      "mode": "100755"
+    },
+    "firmware/INF-04/post-install/inf04-fan.init": {
+      "sha256": "7caa2036540cc748585742f569bfd98770931ba2b11990fb63ec022079ffd8c6",
+      "mode": "100755"
+    },
+    "firmware/INF-04/post-install/inf04-poe-led.init": {
+      "sha256": "487989ade43b848c2f270ac83545fed5e52844e8afed0cd2c6600d91267423af",
+      "mode": "100755"
+    },
+    "firmware/INF-04/post-install/poe-led-control.sh": {
+      "sha256": "d52e7d3f520b4efea85d48bdbd0c554b420971416d866b4d8c0c04a63241e97d",
+      "mode": "100755"
+    },
+    "firmware/INF-04/post-install/poe-led-once.sh": {
+      "sha256": "efbbd8e1e0adaa15d8af325a5348d83d5d5b910aef02a4e3cf1ca2e2b0e99e37",
+      "mode": "100755"
+    },
+    "firmware/INF-04/post-install/root-url.sh": {
+      "sha256": "9a287b3d641184ec9f6f14faa866aa3d6e6a66590c28408c4c624ed41223b364",
+      "mode": "100755"
+    },
+    "firmware/INF-04/post-install/test_fan.py": {
+      "sha256": "3c552a72d08bb8d6e8ece52993461851e886815351eff86f6daae725556bf56a",
+      "mode": "100644"
+    },
+    "firmware/INF-04/post-install/test_poe_led.py": {
+      "sha256": "59b6730d97c0f81f342954c4548e6e48d2999cd05b1ca89e43910cad5a124e51",
+      "mode": "100644"
+    },
+    "firmware/INF-04/post-install/test_poe_led_control.py": {
+      "sha256": "1f943055656d37fa46f3283ffc6b2c408ffe72369e38109d251d75cfc20ec1fd",
+      "mode": "100644"
+    },
+    "firmware/INF-04/post-install/test_root_url.py": {
+      "sha256": "5f1cbb8eb636c0138cd7739eeb2e12ac3e2048b51a6567a439f16d433abc6b1d",
+      "mode": "100644"
+    },
+    "firmware/INF-04/post-install/test_web_enable.py": {
+      "sha256": "98442134e45c47bf8173d76913d857490bd94596dbc377a2f15648cc2f7b97a5",
+      "mode": "100644"
+    },
+    "firmware/INF-04/reproducible-7z.patch": {
+      "sha256": "3548316311e24e0fc2a8d7d4b61c0defbf05fbe702e11bb376b0bf742023912c",
+      "mode": "100644"
+    },
+    "firmware/INF-04/test-7z-repro.sh": {
+      "sha256": "6a8588b035567749230438277ac3492970eecbd20ab500327b19952f7bdc3b39",
+      "mode": "100644"
+    },
+    "firmware/INF-04/test-apk-epoch.py": {
+      "sha256": "47e7b96888e58d5df3358513657fb93d8b91d8ec819f389c572158179c5d69ba",
+      "mode": "100644"
+    },
+    "firmware/INF-04/test-source-adjustment.py": {
+      "sha256": "576704a598607ae98aeaa13fcee9ebd9691a1525981ce5d99dcb68f7631cef40",
+      "mode": "100644"
+    },
+    "firmware/INF-04/verify-repository.py": {
+      "sha256": "e1162e029563004c9e080996ce359ba23dc0b06f933da30c710c2e14c504a514",
+      "mode": "100644"
+    }
+  }
+}

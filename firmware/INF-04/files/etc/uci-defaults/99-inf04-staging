@@ -1,0 +1,12 @@
+#!/bin/sh
+# No credentials or private topology are embedded. Run in RAM or first overlay.
+# Enable management only after private configuration and authentication setup.
+for service in dropbear uhttpd poe sysntpd inf04-poe-led; do
+    [ ! -x "/etc/init.d/$service" ] || "/etc/init.d/$service" disable
+done
+# Cooling remains safe even before provisioning: unknown PoE load selects high.
+if [ -x /etc/init.d/inf04-fan ]; then
+    /etc/init.d/inf04-fan enable
+    /etc/init.d/inf04-fan start
+fi
+exit 0

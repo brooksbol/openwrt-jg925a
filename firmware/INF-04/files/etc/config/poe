@@ -1,0 +1,170 @@
+config global
+	option budget '180'
+
+config port
+	option id '1'
+	option name 'lan8'
+	option enable '1'
+	option poe_plus '1'
+	option priority '2'
+
+config port
+	option id '2'
+	option name 'lan7'
+	option enable '1'
+	option poe_plus '1'
+	option priority '2'
+
+config port
+	option id '3'
+	option name 'lan6'
+	option enable '1'
+	option poe_plus '1'
+	option priority '2'
+
+config port
+	option id '4'
+	option name 'lan5'
+	option enable '1'
+	option poe_plus '1'
+	option priority '2'
+
+config port
+	option id '5'
+	option name 'lan4'
+	option enable '1'
+	option poe_plus '1'
+	option priority '2'
+
+config port
+	option id '6'
+	option name 'lan3'
+	option enable '1'
+	option poe_plus '1'
+	option priority '2'
+
+config port
+	option id '7'
+	option name 'lan2'
+	option enable '1'
+	option poe_plus '1'
+	option priority '2'
+
+config port
+	option id '8'
+	option name 'lan1'
+	option enable '1'
+	option poe_plus '1'
+	option priority '2'
+
+config port
+	option id '9'
+	option name 'lan16'
+	option enable '1'
+	option poe_plus '1'
+	option priority '2'
+
+config port
+	option id '10'
+	option name 'lan15'
+	option enable '1'
+	option poe_plus '1'
+	option priority '2'
+
+config port
+	option id '11'
+	option name 'lan14'
+	option enable '1'
+	option poe_plus '1'
+	option priority '2'
+
+config port
+	option id '12'
+	option name 'lan13'
+	option enable '1'
+	option poe_plus '1'
+	option priority '2'
+
+config port
+	option id '13'
+	option name 'lan12'
+	option enable '1'
+	option poe_plus '1'
+	option priority '2'
+
+config port
+	option id '14'
+	option name 'lan11'
+	option enable '1'
+	option poe_plus '1'
+	option priority '2'
+
+config port
+	option id '15'
+	option name 'lan10'
+	option enable '1'
+	option poe_plus '1'
+	option priority '2'
+
+config port
+	option id '16'
+	option name 'lan9'
+	option enable '1'
+	option poe_plus '1'
+	option priority '2'
+
+config port
+	option id '17'
+	option name 'lan24'
+	option enable '1'
+	option poe_plus '1'
+	option priority '2'
+
+config port
+	option id '18'
+	option name 'lan23'
+	option enable '1'
+	option poe_plus '1'
+	option priority '2'
+
+config port
+	option id '19'
+	option name 'lan22'
+	option enable '1'
+	option poe_plus '1'
+	option priority '2'
+
+config port
+	option id '20'
+	option name 'lan21'
+	option enable '1'
+	option poe_plus '1'
+	option priority '2'
+
+config port
+	option id '21'
+	option name 'lan20'
+	option enable '1'
+	option poe_plus '1'
+	option priority '2'
+
+config port
+	option id '22'
+	option name 'lan19'
+	option enable '1'
+	option poe_plus '1'
+	option priority '2'
+
+config port
+	option id '23'
+	option name 'lan18'
+	option enable '1'
+	option poe_plus '1'
+	option priority '2'
+
+config port
+	option id '24'
+	option name 'lan17'
+	option enable '1'
+	option poe_plus '1'
+	option priority '2'
