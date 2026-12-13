@@ -24,7 +24,7 @@ Permanent installation replaces the Comware firmware filesystem, including its b
 
 ## Project status
 
-The device-specific corrections have been exercised on an actual JG925A, including permanent OpenWrt boot, PoE delivery, physical indicator observation, fan stop/restart behavior, modern key SSH and browser administration. This does not certify every PoE output, full-load thermal behavior, or every SFP module. The whole public image has separate offline checks; see the release's validation record for its exact qualification. No throughput number from a Wi-Fi internet test is presented as an ASIC forwarding benchmark.
+The device-specific corrections have been exercised on an actual JG925A, including permanent OpenWrt boot, PoE delivery, physical indicator observation, fan stop/restart behavior, modern key SSH and browser administration. This does not certify every PoE output, full-load thermal behavior, or every SFP module. The whole public image requires separate offline checks; see the release's validation record for its exact qualification. No throughput number from a Wi-Fi internet test is presented as an ASIC forwarding benchmark.
 
 Source and documentation were developed with AI assistance and independent agent review; physical observations were made by the operator. There is no warranty or claimed vendor certification. Contributions should remain small and upstream-oriented. This repository does not imply acceptance by upstream OpenWrt.
 
