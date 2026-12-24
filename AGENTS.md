@@ -1,0 +1,1 @@
+**Universal governance — first read and apply the [Architect mandate and engineering doctrine](https://github.com/brooksbol/portfolio/blob/main/architecture/three-actor-model.md#universal-architect-mandate--principal-direction-december-23-2026) ([adoption record](https://github.com/brooksbol/portfolio/pull/67)); existing project-specific authority remains intact.**
